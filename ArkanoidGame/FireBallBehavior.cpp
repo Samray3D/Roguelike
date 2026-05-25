@@ -1,6 +1,6 @@
 #include "FireBallBehavior.h"
 
-namespace SnakeGame
+namespace RogalikueGame
 {
 	void FireBallBehavior::Update(sf::CircleShape& ball, sf::Vector2f& velocity, float timeDelta)
 	{

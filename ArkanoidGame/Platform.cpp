@@ -1,7 +1,7 @@
 #include "Platform.h"
 #include "GameSettings.h"
 
-namespace SnakeGame
+namespace RogalikueGame
 {
 	Platform::Platform() :
 		width(100.f),

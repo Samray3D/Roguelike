@@ -6,7 +6,7 @@
 #include <sstream>
 #include <map>
 
-namespace SnakeGame
+namespace RogalikueGame
 {
 	void GameStateRecords::Init(Game* game)
 	{

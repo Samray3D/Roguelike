@@ -2,7 +2,7 @@
 #include <vector>
 #include "IScoreObserver.h"
 
-namespace SnakeGame
+namespace RogalikueGame
 {
 	class ScoreSubject
 	{

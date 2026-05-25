@@ -1,7 +1,7 @@
 #include "ScoreDisplay.h"
 #include "Text.h"
 
-namespace SnakeGame
+namespace RogalikueGame
 {
 	void ScoreDisplay::Init(sf::Font& font)
 	{

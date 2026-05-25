@@ -1,6 +1,6 @@
 #include "SaveManager.h"
 
-namespace SnakeGame
+namespace RogalikueGame
 {
 	void SaveManager::SaveState(std::unique_ptr<GameMemento> memento)
 	{

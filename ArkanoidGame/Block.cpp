@@ -1,6 +1,6 @@
 #include "Block.h"
 
-namespace SnakeGame
+namespace RogalikueGame
 {
 	Block::Block()
 	{

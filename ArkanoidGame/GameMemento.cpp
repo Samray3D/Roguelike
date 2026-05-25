@@ -1,6 +1,6 @@
 #include "GameMemento.h"
 
-namespace SnakeGame
+namespace RogalikueGame
 {
 	GameMemento::GameMemento(const sf::Vector2f& ballPos, const sf::Vector2f& ballVel, const sf::Vector2f& platformPos, int scr, int blocks) :
 		ballPosition(ballPos),

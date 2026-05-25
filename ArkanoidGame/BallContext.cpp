@@ -1,6 +1,6 @@
 #include "BallContext.h"
 
-namespace SnakeGame
+namespace RogalikueGame
 {
 	void BallContext::SetBehavior(std::unique_ptr<IBallBehavior> newBehavior)
 	{

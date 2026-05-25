@@ -11,7 +11,7 @@
 #include <unordered_map>
 
 
-namespace SnakeGame
+namespace RogalikueGame
 {
 	enum class GameOptions: std::uint8_t
 	{

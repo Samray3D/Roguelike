@@ -1,6 +1,6 @@
 #pragma once
 
-namespace SnakeGame
+namespace RogalikueGame
 {
 	template<typename T>
 	struct Vector2D

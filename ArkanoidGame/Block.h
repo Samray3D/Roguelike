@@ -2,7 +2,7 @@
 #include <SFML/Graphics.hpp>
 #include "GameObject.h"
 
-namespace SnakeGame
+namespace RogalikueGame
 {
 	class Block : public GameObject
 	{

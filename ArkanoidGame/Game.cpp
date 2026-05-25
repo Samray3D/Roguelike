@@ -9,7 +9,7 @@
 #include "GameStateRecords.h"
 #include "GameStateData.h"
 
-namespace SnakeGame
+namespace RogalikueGame
 {
 	const char* PLAYER_NAME = "Player";
 	Game::Game()

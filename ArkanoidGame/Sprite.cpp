@@ -2,7 +2,7 @@
 #include "GameSettings.h"
 
 
-namespace SnakeGame
+namespace RogalikueGame
 {
 	void InitSprite(sf::Sprite& sprite, float desiredWidth, float desiredHeight, const sf::Texture& texture)
 	{

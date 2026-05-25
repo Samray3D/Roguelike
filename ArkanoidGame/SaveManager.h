@@ -3,7 +3,7 @@
 #include <stack>
 #include <memory>
 
-namespace SnakeGame
+namespace RogalikueGame
 {
 	class SaveManager
 	{
