@@ -2,11 +2,11 @@
 #include <cstdlib>
 #include <ctime>
 
-namespace SnakeGame
+namespace RogalikueGame
 {
 
 	Application::Application(const std::string& gameName) :
-		window(sf::VideoMode(SCREEN_WIDTH,SCREEN_HEGHT), "SnakeGame")
+		window(sf::VideoMode(SCREEN_WIDTH,SCREEN_HEGHT), "Rogalikue")
 	{
 		unsigned int seed = (unsigned int)time(nullptr);
 		srand(seed);

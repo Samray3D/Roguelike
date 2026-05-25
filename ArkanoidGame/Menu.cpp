@@ -1,7 +1,7 @@
 #include "Menu.h"
 #include <assert.h>
 
-namespace SnakeGame
+namespace RogalikueGame
 {
 	void InitMenuItem(MenuItem& item)
 	{

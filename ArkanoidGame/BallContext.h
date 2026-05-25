@@ -3,7 +3,7 @@
 #include "IBallBehavior.h"
 #include <SFML/Graphics.hpp>
 
-namespace SnakeGame
+namespace RogalikueGame
 {
 	class BallContext
 	{

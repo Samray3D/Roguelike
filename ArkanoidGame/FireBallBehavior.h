@@ -1,7 +1,7 @@
 #pragma once
 #include "IBallBehavior.h"
 
-namespace SnakeGame
+namespace RogalikueGame
 {
 	class FireBallBehavior : public IBallBehavior
 	{

@@ -1,6 +1,6 @@
 #include "DurableBlock.h"
 
-namespace SnakeGame
+namespace RogalikueGame
 {
 	void DurableBlock::Init(float width, float height, const std::vector<sf::Color>& colors)
 	{

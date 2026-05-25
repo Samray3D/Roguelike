@@ -1,6 +1,6 @@
 #include "SpeedPlatformDecorator.h"
 
-namespace SnakeGame
+namespace RogalikueGame
 {
 	SpeedPlatformDecorator::SpeedPlatformDecorator(std::unique_ptr<IPlatform> p) :
 		PlatformDecorator(std::move(p)),

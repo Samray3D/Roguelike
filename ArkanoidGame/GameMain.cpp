@@ -2,7 +2,7 @@
 #include "Application.h"
 
 
-using namespace SnakeGame;
+using namespace RogalikueGame;
 
 int main()
 {

@@ -1,7 +1,7 @@
 #include "ScoreSubject.h"
 #include <algorithm>
 
-namespace SnakeGame
+namespace RogalikueGame
 {
 	void ScoreSubject::AddObserver(IScoreObserver* observer)
 	{

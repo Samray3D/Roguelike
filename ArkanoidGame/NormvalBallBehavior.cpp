@@ -1,6 +1,6 @@
 #include "NormalBallBehavior.h"
 
-namespace SnakeGame
+namespace RogalikueGame
 {
 	void NormalBallBehavior::Update(sf::CircleShape& ball, sf::Vector2f& velocity, float timeDelta)
 	{

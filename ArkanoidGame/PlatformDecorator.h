@@ -2,7 +2,7 @@
 #include "IPlatform.h"
 #include <memory>
 
-namespace SnakeGame
+namespace RogalikueGame
 {
 	class PlatformDecorator : public IPlatform
 	{

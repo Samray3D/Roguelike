@@ -4,7 +4,7 @@
 #include <assert.h>
 #include <sstream>
 
-namespace SnakeGame
+namespace RogalikueGame
 {
 
 	void GameStateGameOver::Init(Game* game)

@@ -1,7 +1,7 @@
 #include "Bonus.h"
 #include "Text.h"
 
-namespace SnakeGame
+namespace RogalikueGame
 {
 	Bonus::Bonus(const sf::Vector2f& position, BonusType bonusType) : type(bonusType)
 	{

@@ -5,7 +5,7 @@
 #include <sstream>
 #include "FireBallBehavior.h"
 
-namespace SnakeGame
+namespace RogalikueGame
 {
 	GameStatePlaying::GameStatePlaying() : bonusTimer(0.f)
 	{

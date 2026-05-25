@@ -1,7 +1,7 @@
 #pragma once
 #include "IPlatform.h"
 
-namespace SnakeGame
+namespace RogalikueGame
 {
 	class Platform : public IPlatform
 	{

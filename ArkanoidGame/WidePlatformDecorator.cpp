@@ -1,6 +1,6 @@
 #include "WidePlatformDecorator.h"
 
-namespace SnakeGame
+namespace RogalikueGame
 {
 	WidePlatformDecorator::WidePlatformDecorator(std::unique_ptr<IPlatform> p) :
 		PlatformDecorator(std::move(p)),

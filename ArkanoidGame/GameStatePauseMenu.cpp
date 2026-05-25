@@ -2,7 +2,7 @@
 #include "Game.h"
 #include <assert.h>
 
-namespace SnakeGame
+namespace RogalikueGame
 {
 	void GameStatePauseMenu::Init(Game* game)
 	{

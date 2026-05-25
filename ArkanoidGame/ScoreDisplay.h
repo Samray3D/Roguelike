@@ -2,7 +2,7 @@
 #include "IScoreObserver.h"
 #include <SFML/Graphics.hpp>
 
-namespace SnakeGame
+namespace RogalikueGame
 {
 	class ScoreDisplay : public IScoreObserver
 	{

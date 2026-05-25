@@ -1,7 +1,7 @@
 #pragma once
 #include "PlatformDecorator.h"
 
-namespace SnakeGame
+namespace RogalikueGame
 {
 	class SpeedPlatformDecorator : public PlatformDecorator
 	{

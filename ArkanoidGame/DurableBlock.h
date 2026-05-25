@@ -2,7 +2,7 @@
 #include "Block.h"
 #include <vector>
 
-namespace SnakeGame
+namespace RogalikueGame
 {
 	class DurableBlock : public Block
 	{
