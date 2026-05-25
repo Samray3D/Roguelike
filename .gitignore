@@ -1,0 +1,7 @@
+# temporary directories
+.vs
+x64
+x86
+*.user
+.vcxproj.filters
+.vcxproj.user
